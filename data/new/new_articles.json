@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-29T10:56:43.254177+09:00",
-  "date": "2026-11-29",
-  "count": 4,
+  "generated_at": "2026-11-30T11:35:00.896589+09:00",
+  "date": "2026-11-30",
+  "count": 1,
   "articles": [
     {
-      "source_id": "src_20261129_1519",
-      "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
-      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga",
-      "publisher": "InfoQ",
-      "author": "Steef-Jan Wiggers",
-      "published_at": "2026-11-28",
+      "source_id": "src_20261130_1471",
+      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+      "publisher": "Publickey",
+      "author": "jniino",
+      "published_at": "2026-11-29",
       "event_date": null,
-      "collected_at": "2026-11-29T10:56:42.781836+09:00",
+      "collected_at": "2026-11-30T11:35:00.199239+09:00",
       "source_type": "secondary",
-      "language": "en",
-      "content_hash": "sha256:022cc27767cc9d22896e9ae800d7a0ae9cfe5523e79f5507280cf56e81d47025",
+      "language": "ja",
+      "content_hash": "sha256:67c418bf18d983028880b39cf5ec9e417019a6f82d21ad0880410a0adc7587be",
       "retrieval_status": "success",
-      "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
-      "category": "engineering_management",
+      "summary": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを...",
+      "category": "ai_coding",
       "priority": "medium",
       "topics": [
         "ai_coding"
@@ -32,99 +32,6 @@
         "preference_fit": 3
       },
       "total_score": 3.75,
-      "must_include": false
-    },
-    {
-      "source_id": "src_20261129_1516",
-      "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-      "url": "https://www.infoq.com/news/2026/11/google-long-context-training",
-      "publisher": "InfoQ",
-      "author": "Sergio De Simone",
-      "published_at": "2026-11-28",
-      "event_date": null,
-      "collected_at": "2026-11-29T10:56:42.781836+09:00",
-      "source_type": "secondary",
-      "language": "en",
-      "content_hash": "sha256:8622275162c4b8d7163d74b6076575ab1b562698c3701d3163e5406fbf9d5ae9",
-      "retrieval_status": "success",
-      "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
-      "category": "engineering_management",
-      "priority": "medium",
-      "topics": [
-        "ai_coding"
-      ],
-      "scores": {
-        "relevance": 4,
-        "impact": 4,
-        "novelty": 5,
-        "reliability": 3,
-        "actionability": 3,
-        "purpose_alignment": 2,
-        "preference_fit": 3
-      },
-      "total_score": 3.6,
-      "must_include": false
-    },
-    {
-      "source_id": "src_20261129_1517",
-      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
-      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship",
-      "publisher": "InfoQ",
-      "author": "Daniel Dominguez",
-      "published_at": "2026-11-28",
-      "event_date": null,
-      "collected_at": "2026-11-29T10:56:42.781836+09:00",
-      "source_type": "secondary",
-      "language": "en",
-      "content_hash": "sha256:a796111fb5f14b2b5ccc5079a1f15a8d2eb42d9608cf7877cbb659461a536c0e",
-      "retrieval_status": "success",
-      "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
-      "category": "engineering_management",
-      "priority": "medium",
-      "topics": [
-        "ai_coding"
-      ],
-      "scores": {
-        "relevance": 4,
-        "impact": 4,
-        "novelty": 5,
-        "reliability": 3,
-        "actionability": 3,
-        "purpose_alignment": 2,
-        "preference_fit": 3
-      },
-      "total_score": 3.6,
-      "must_include": false
-    },
-    {
-      "source_id": "src_20261129_1518",
-      "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
-      "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access",
-      "publisher": "InfoQ",
-      "author": "Renato Losio",
-      "published_at": "2026-11-28",
-      "event_date": null,
-      "collected_at": "2026-11-29T10:56:42.781836+09:00",
-      "source_type": "secondary",
-      "language": "en",
-      "content_hash": "sha256:8cd74e5fc2b287e26d6093441614eec3c52637000dfc8edf54fd36434946361a",
-      "retrieval_status": "success",
-      "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
-      "category": "engineering_management",
-      "priority": "medium",
-      "topics": [
-        "ai_coding"
-      ],
-      "scores": {
-        "relevance": 4,
-        "impact": 4,
-        "novelty": 5,
-        "reliability": 3,
-        "actionability": 3,
-        "purpose_alignment": 2,
-        "preference_fit": 3
-      },
-      "total_score": 3.6,
       "must_include": false
     }
   ],
