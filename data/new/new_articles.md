@@ -1,203 +1,183 @@
-# 新着記事ダイジェスト 2026-12-01
+# 新着記事ダイジェスト 2026-12-03
 
-候補 20件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
+候補 18件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## 🚨 マイナアプリの脆弱性の公表について
+## v2.1.334
 
-- URL: https://www.digital.go.jp/press/5c7d738f-9613-488e-a545-c0d761a57104
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-11-30
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
-
-## 🚨 Private vulnerability reporting is reshaping open source security on GitHub
-
-- URL: https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github
-- 発行元: GitHub Blog(種別: primary)
-- 公開日: 2026-11-30
-- トピック: uncategorized
-- 総合スコア: 2.8
-
-More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .
-
-## v2.1.333
-
-- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.333
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.334
 - 発行元: Claude Code Releases(種別: primary)
-- 公開日: 2026-11-30
+- 公開日: 2026-12-01
 - トピック: ai_coding
-- 総合スコア: 4.15
+- 総合スコア: 4.05
 
-What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop a slow PowerShell parser before its retry starts, so the two don't run together Added a notice when a
+What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its health and metrics pages Added placement: "full" and Client autoFocus so a mod's pane can fill the 
 
-## Netomi unlocks the agentic web for the enterprise
+## OpenAI and AWS expand partnership at re:Invent
 
-- URL: https://openai.com/business/customer-stories/netomi-2026
+- URL: https://openai.com/index/openai-aws-reinvent-2026
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-11-30
+- 公開日: 2026-12-01
 - トピック: ai_coding
-- 総合スコア: 4.15
+- 総合スコア: 4.05
 
-Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
 
-## People must remain in control of the future
+## AWS is making a higher standard of security possible
 
-- URL: https://openai.com/index/people-must-remain-in-control-of-the-future
-- 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-11-30
-- トピック: ai_coding
-- 総合スコア: 4.15
-
-OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
-
-## AWS builds new paths from idea to app for developers
-
-- URL: https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers
+- URL: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible
 - 発行元: AWS News Blog(種別: primary)
 - 公開日: 2026-12-01
 - トピック: ai_coding
-- 総合スコア: 3.9
+- 総合スコア: 3.95
 
-AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.
+At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.
 
-## More agents, fewer blind spots: Inside GitHub Copilot code review
+## AWS helps agents do more with your data
 
-- URL: https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review
-- 発行元: GitHub Blog(種別: primary)
-- 公開日: 2026-11-30
+- URL: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data
+- 発行元: AWS News Blog(種別: primary)
+- 公開日: 2026-12-02
 - トピック: ai_coding
 - 総合スコア: 3.9
 
-How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .
+New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.
 
-## 令和8年度（2026年度）デジタル庁情報システム調達改革検討会（第3回） の開催情報と資料を掲載しました
+## AWS builds for more ambitious agents
 
-- URL: https://www.digital.go.jp/councils/procurement-reform/FY2026/35785e8e-40a4-4ee5-a4d2-77b27d476375
-- 発行元: デジタル庁 新着情報(種別: primary)
+- URL: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents
+- 発行元: AWS News Blog(種別: primary)
 - 公開日: 2026-12-01
-- トピック: public_policy
-- 総合スコア: 3.85
+- トピック: ai_coding
+- 総合スコア: 3.8
 
+At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.
 
+## 野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開
 
-## デジタル庁における公益通報等の方法や通報先を更新しました
+- URL: https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html
+- 発行元: Publickey(種別: secondary)
+- 公開日: 2026-12-02
+- トピック: ai_coding
+- 総合スコア: 3.75
 
-- URL: https://www.digital.go.jp/applications/whistle-blowing
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-01
-- トピック: public_policy
-- 総合スコア: 3.85
+Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for...
 
+## e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP
 
+- URL: https://www.infoq.com/news/2026/12/e2e-agent-tests
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-02
+- トピック: ai_coding
+- 総合スコア: 3.75
 
-## デジタル庁を騙った詐欺メールや、マイナポータルを騙った偽サイト（フィッシング詐欺）にご注意ください
+e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Codex subscriptions via the Agent Client Protocol. The release also adds BrowserStack real-device support, an e2e doctor preflight command, and MCP test execution. It includes several breaking changes. By Daniel Curtis
 
-- URL: https://services.digital.go.jp/mynaportal/news/88492d419c2a902c4f27f
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-11-30
-- トピック: public_policy
-- 総合スコア: 3.85
+## AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ
 
+- URL: https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html
+- 発行元: Publickey(種別: secondary)
+- 公開日: 2026-12-02
+- トピック: ai_coding, sier_business
+- 総合スコア: 3.65
 
+Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE...
 
-## ［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証
+## ［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル
 
-- URL: https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
+- URL: https://www.publickey1.jp/blog/26/awsamazon_ergoai.html
 - 発行元: Publickey(種別: secondary)
 - 公開日: 2026-12-01
 - トピック: ai_coding
-- 総合スコア: 3.75
+- 総合スコア: 3.65
 
-Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する...
+Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ...
 
-## ［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表
+## ［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表
 
-- URL: https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html
+- URL: https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html
 - 発行元: Publickey(種別: secondary)
-- 公開日: 2026-11-30
+- 公開日: 2026-12-01
 - トピック: ai_coding
-- 総合スコア: 3.75
+- 総合スコア: 3.65
 
-Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しま...
+Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共...
 
-## Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs
+## Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes
 
-- URL: https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components
+- URL: https://www.infoq.com/news/2026/12/huggingface-harness-adapters
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-11-30
+- 公開日: 2026-12-01
 - トピック: ai_coding
-- 総合スコア: 3.75
+- 総合スコア: 3.65
 
-Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Turbopack improvements, React 19.3, and agent-based upgrade tooling. A security patch followed on October 14. By Daniel Curtis
+Hugging Face has released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in. By Daniel Dominguez
 
-## DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning
+## Presentation: Refreshing Stale Code Intelligence
 
-- URL: https://www.infoq.com/news/2026/11/doordash-decoupled-search
+- URL: https://www.infoq.com/presentations/ai-coding-agents-repo-rules
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-11-30
+- 公開日: 2026-12-02
 - トピック: ai_coding
 - 総合スコア: 3.6
 
-DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding. By Leela Kumili
+Jeff Smith discusses the "intelligence gap" in agentic code generation, explaining why RAG cannot retrieve undocumented tribal knowledge. He shares concrete data on PR review fatigue, repo fingerprinting, and practical workflows for engineering leaders to extract architectural constraints, prioritize finite context budgets, and enforce durable codebase rules across the SDLC. By Jeff Smith
 
-## マイナンバーカードによる本人確認で利用できる様々なサービスをマイナちゃんが紹介する「マイナチャレンジ」動画を公開しました
+## ［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に
 
-- URL: https://www.digital.go.jp/press/38165469-7a14-4f07-b9d3-49e561c050ac
-- 発行元: デジタル庁 新着情報(種別: primary)
+- URL: https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html
+- 発行元: Publickey(種別: secondary)
 - 公開日: 2026-12-01
-- トピック: uncategorized
-- 総合スコア: 3.2
+- トピック: ai_coding
+- 総合スコア: 3.5
 
+Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt Garm...
 
+## AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work
 
-## Smart Biz iT builds a cyber coach for small businesses with dots
+- URL: https://www.infoq.com/news/2026/12/aws-strands-rust-preview
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-01
+- トピック: ai_coding
+- 総合スコア: 3.5
 
-- URL: https://openai.com/business/customer-stories/smart-biz-it-dots
+AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene. By Robert Krzaczyński
+
+## Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study
+
+- URL: https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-01
+- トピック: ai_coding
+- 総合スコア: 3.5
+
+Catherine Weeks discusses Red Hat's framework for scaling agentic AI across the SDLC. She shares how engineering teams balance copilots and autonomous AI factories across organizational, team, and individual layers - automating painful bottlenecks like oversized RFEs while using custom eval harnesses, sandboxing, and human-in/on-the-loop controls to ensure speed never compromises software quality. By Catherine Weeks
+
+## Why Organizations Need an Agentic AI Detection and Response Strategy That Protects All Domains
+
+- URL: /sponsored/2026/12/why-organizations-need-an-agentic-ai-detection-and-response-strategy-that-protects-all-domains
+- 発行元: Harvard Business Review(種別: secondary)
+- 公開日: 2026-12-01
+- トピック: ai_coding, mba
+- 総合スコア: 3.5
+
+Sponsor Content Webinar from CrowdStrike.
+
+## Hierarchies Aren’t Bad. Most Just Need Fixing.
+
+- URL: /podcast/2026/12/hierarchies-arent-bad-most-just-need-fixing
+- 発行元: Harvard Business Review(種別: secondary)
+- 公開日: 2026-12-01
+- トピック: mba
+- 総合スコア: 3.3
+
+A conversation with professor of organizational behavior Nir Halevy on the structures, systems, and culture that help businesses thrive.
+
+## Bringing dots to more people in ChatGPT
+
+- URL: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-11-30
+- 公開日: 2026-12-02
 - トピック: uncategorized
 - 総合スコア: 3.05
 
-Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
-
-## アドレス・ベース・レジストリの利用促進の取組に「ABRジオコーダーとは」を掲載しました
-
-- URL: https://www.digital.go.jp/policies/base_registry_address
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-01
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
-
-## 公金受取口座として登録可能な口座の金融機関・店舗一覧（銀行）を更新しました
-
-- URL: https://www.digital.go.jp/policies/account_registration/list-registerable-account/bank
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-01
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
-
-## 期間業務職員（事務補助、秘書、自動車運転手）の募集について掲載しました
-
-- URL: https://www.digital.go.jp/recruitment/other
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-01
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
-
-## 古川大臣記者会見（令和8年12月1日）動画を掲載しました
-
-- URL: https://www.digital.go.jp/speech/minister-261201-01
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-01
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
+Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
