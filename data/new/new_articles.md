@@ -1,183 +1,173 @@
-# 新着記事ダイジェスト 2026-12-03
+# 新着記事ダイジェスト 2026-12-04
 
-候補 18件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
+候補 17件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## v2.1.334
+## 🚨 How GoDaddy brings OpenAI Daybreak into everyday security work
 
-- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.334
-- 発行元: Claude Code Releases(種別: primary)
-- 公開日: 2026-12-01
-- トピック: ai_coding
-- 総合スコア: 4.05
-
-What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its health and metrics pages Added placement: "full" and Client autoFocus so a mod's pane can fill the 
-
-## OpenAI and AWS expand partnership at re:Invent
-
-- URL: https://openai.com/index/openai-aws-reinvent-2026
+- URL: https://openai.com/business/customer-stories/godaddy
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-01
+- 公開日: 2026-12-02
 - トピック: ai_coding
 - 総合スコア: 4.05
 
-OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
+GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
 
-## AWS is making a higher standard of security possible
+## Intuit and OpenAI build NightFalcon to secure complex workflows
 
-- URL: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible
-- 発行元: AWS News Blog(種別: primary)
-- 公開日: 2026-12-01
+- URL: https://openai.com/business/customer-stories/intuit
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-03
 - トピック: ai_coding
-- 総合スコア: 3.95
+- 総合スコア: 4.3
 
-At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.
+NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
 
-## AWS helps agents do more with your data
+## v2.1.336
 
-- URL: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data
-- 発行元: AWS News Blog(種別: primary)
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.336
+- 発行元: Claude Code Releases(種別: primary)
+- 公開日: 2026-12-03
+- トピック: ai_coding
+- 総合スコア: 4.15
+
+What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login 
+
+## v2.1.335
+
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.335
+- 発行元: Claude Code Releases(種別: primary)
+- 公開日: 2026-12-03
+- トピック: ai_coding
+- 総合スコア: 4.15
+
+What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the
+
+## The demand for frontier intelligence
+
+- URL: https://openai.com/index/the-demand-for-frontier-intelligence
+- 発行元: OpenAI News(種別: primary)
 - 公開日: 2026-12-02
 - トピック: ai_coding
-- 総合スコア: 3.9
+- 総合スコア: 4.05
 
-New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.
+OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
 
-## AWS builds for more ambitious agents
+## OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
 
-- URL: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents
-- 発行元: AWS News Blog(種別: primary)
-- 公開日: 2026-12-01
+- URL: https://openai.com/index/expanding-our-salesforce-partnership
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-02
 - トピック: ai_coding
-- 総合スコア: 3.8
+- 総合スコア: 4.05
 
-At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.
+OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
 
-## 野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開
+## Joint statement on transition to post-quantum cryptography
 
-- URL: https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html
+- URL: https://openai.com/index/joint-statement-post-quantum-cryptography
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-02
+- トピック: ai_coding
+- 総合スコア: 4.05
+
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
+
+## Momentic builds software tests that adapt as products change
+
+- URL: https://openai.com/business/customer-stories/momentic
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-02
+- トピック: ai_coding
+- 総合スコア: 4.05
+
+Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
+
+## AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能
+
+- URL: https://www.publickey1.jp/blog/26/awspostgresql.html
 - 発行元: Publickey(種別: secondary)
-- 公開日: 2026-12-02
+- 公開日: 2026-12-03
 - トピック: ai_coding
 - 総合スコア: 3.75
 
-Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for...
+Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now...
 
-## e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP
+## 「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ
 
-- URL: https://www.infoq.com/news/2026/12/e2e-agent-tests
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-02
+- URL: https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html
+- 発行元: Publickey(種別: secondary)
+- 公開日: 2026-12-03
 - トピック: ai_coding
 - 総合スコア: 3.75
 
-e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Codex subscriptions via the Agent Client Protocol. The release also adds BrowserStack real-device support, an e2e doctor preflight command, and MCP test execution. It includes several breaking changes. By Daniel Curtis
+Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...
 
-## AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ
+## Devframe: A Framework-Neutral Foundation for Pluggable DevTools
 
-- URL: https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html
-- 発行元: Publickey(種別: secondary)
-- 公開日: 2026-12-02
-- トピック: ai_coding, sier_business
-- 総合スコア: 3.65
-
-Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE...
-
-## ［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル
-
-- URL: https://www.publickey1.jp/blog/26/awsamazon_ergoai.html
-- 発行元: Publickey(種別: secondary)
-- 公開日: 2026-12-01
-- トピック: ai_coding
-- 総合スコア: 3.65
-
-Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ...
-
-## ［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表
-
-- URL: https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html
-- 発行元: Publickey(種別: secondary)
-- 公開日: 2026-12-01
-- トピック: ai_coding
-- 総合スコア: 3.65
-
-Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共...
-
-## Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes
-
-- URL: https://www.infoq.com/news/2026/12/huggingface-harness-adapters
+- URL: https://www.infoq.com/news/2026/12/devframe-dev-tools
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-01
-- トピック: ai_coding
-- 総合スコア: 3.65
-
-Hugging Face has released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in. By Daniel Dominguez
-
-## Presentation: Refreshing Stale Code Intelligence
-
-- URL: https://www.infoq.com/presentations/ai-coding-agents-repo-rules
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-02
+- 公開日: 2026-12-03
 - トピック: ai_coding
 - 総合スコア: 3.6
 
-Jeff Smith discusses the "intelligence gap" in agentic code generation, explaining why RAG cannot retrieve undocumented tribal knowledge. He shares concrete data on PR review fatigue, repo fingerprinting, and practical workflows for engineering leaders to extract architectural constraints, prioritize finite context budgets, and enforce durable codebase rules across the SDLC. By Jeff Smith
+Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP server, or static report. Vite DevTools and Nuxt DevTools v4 build on it. RPC functions stay private to coding agents unless exposed. Devframe v1.0 is MIT-licensed. By Daniel Curtis
 
-## ［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に
+## DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines
 
-- URL: https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html
-- 発行元: Publickey(種別: secondary)
-- 公開日: 2026-12-01
-- トピック: ai_coding
-- 総合スコア: 3.5
-
-Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt Garm...
-
-## AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work
-
-- URL: https://www.infoq.com/news/2026/12/aws-strands-rust-preview
+- URL: https://www.infoq.com/news/2026/12/digitalocean-microvms
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-01
+- 公開日: 2026-12-03
 - トピック: ai_coding
-- 総合スコア: 3.5
+- 総合スコア: 3.6
 
-AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene. By Robert Krzaczyński
+DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring secure compute environments that can be paused and resumed without incurring idle compute charges. By Sergio De Simone
 
-## Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study
+## AWS Context Goes Generally Available With Free Shared Graphs for Business Agents
 
-- URL: https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc
+- URL: https://www.infoq.com/news/2026/12/aws-context-ga
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-01
+- 公開日: 2026-12-02
 - トピック: ai_coding
 - 総合スコア: 3.5
 
-Catherine Weeks discusses Red Hat's framework for scaling agentic AI across the SDLC. She shares how engineering teams balance copilots and autonomous AI factories across organizational, team, and individual layers - automating painful bottlenecks like oversized RFEs while using custom eval harnesses, sandboxing, and human-in/on-the-loop controls to ensure speed never compromises software quality. By Catherine Weeks
+AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents can query that map instead of relying only on hand-written prompts and skills. According to AWS, creating and storing those graphs for eligible first-party database and analytics services carries no additional charge. By Robert Krzaczyński
 
-## Why Organizations Need an Agentic AI Detection and Response Strategy That Protects All Domains
+## What Warren Buffett Taught Us About Management
 
-- URL: /sponsored/2026/12/why-organizations-need-an-agentic-ai-detection-and-response-strategy-that-protects-all-domains
+- URL: /2026/12/what-warren-buffett-taught-us-about-management
 - 発行元: Harvard Business Review(種別: secondary)
-- 公開日: 2026-12-01
-- トピック: ai_coding, mba
-- 総合スコア: 3.5
-
-Sponsor Content Webinar from CrowdStrike.
-
-## Hierarchies Aren’t Bad. Most Just Need Fixing.
-
-- URL: /podcast/2026/12/hierarchies-arent-bad-most-just-need-fixing
-- 発行元: Harvard Business Review(種別: secondary)
-- 公開日: 2026-12-01
+- 公開日: 2026-12-02
 - トピック: mba
 - 総合スコア: 3.3
 
-A conversation with professor of organizational behavior Nir Halevy on the structures, systems, and culture that help businesses thrive.
+Six articles from the HBR archive that explore his unique approach to leadership, investing for the long term, and writing to shareholders in plain English.
 
-## Bringing dots to more people in ChatGPT
+## How we measure alignment
 
-- URL: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+- URL: https://openai.com/index/how-we-measure-alignment
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-02
+- 公開日: 2026-12-03
 - トピック: uncategorized
 - 総合スコア: 3.05
 
-Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
+We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
+
+## Pillsbury is rethinking access to its collective legal knowledge
+
+- URL: https://openai.com/business/customer-stories/pillsbury
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-03
+- トピック: uncategorized
+- 総合スコア: 3.05
+
+Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
+
+## AI・デジタル改革推進専門調査会（第2回）を開催しました
+
+- URL: https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3
+- 発行元: デジタル庁 新着情報(種別: primary)
+- 公開日: 2026-12-03
+- トピック: uncategorized
+- 総合スコア: 3.05
+
+
