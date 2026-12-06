@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-05T11:50:24.833328+09:00",
-  "date": "2026-12-05",
-  "count": 4,
+  "generated_at": "2026-12-06T11:12:20.065167+09:00",
+  "date": "2026-12-06",
+  "count": 1,
   "articles": [
     {
-      "source_id": "src_20261205_001",
-      "title": "v2.1.337",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "publisher": "Claude Code Releases",
-      "author": "claude-code-publisher[bot]",
-      "published_at": "2026-12-04",
+      "source_id": "src_20261206_011",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publisher": "OpenAI News",
+      "author": null,
+      "published_at": "2026-12-05",
       "event_date": null,
-      "collected_at": "2026-12-05T11:50:24.296814+09:00",
+      "collected_at": "2026-12-06T11:12:19.349185+09:00",
       "source_type": "primary",
       "language": "en",
-      "content_hash": "sha256:14f9c94170f14dc54d66778d8b229df640192c239107e7ad11489d66dd1b20db",
+      "content_hash": "sha256:c1206c8fbd17ba08972fc2dec3fda50cc6cd40ac46f9241af4fec2e4c47d46b1",
       "retrieval_status": "success",
-      "summary": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control Added built_in to the MCP server details that hooks receive: Claude Desktop sets it",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "category": "ai_coding",
       "priority": "high",
       "topics": [
@@ -32,99 +32,6 @@
         "preference_fit": 3
       },
       "total_score": 4.15,
-      "must_include": false
-    },
-    {
-      "source_id": "src_20261205_1535",
-      "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
-      "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents",
-      "publisher": "InfoQ",
-      "author": "Daniel Dominguez",
-      "published_at": "2026-12-04",
-      "event_date": null,
-      "collected_at": "2026-12-05T11:50:24.296814+09:00",
-      "source_type": "secondary",
-      "language": "en",
-      "content_hash": "sha256:5a698783562f98c0ba9936a66729a9266591955e8d8857da20e4c14cc0f5907b",
-      "retrieval_status": "success",
-      "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
-      "category": "engineering_management",
-      "priority": "medium",
-      "topics": [
-        "ai_coding"
-      ],
-      "scores": {
-        "relevance": 4,
-        "impact": 4,
-        "novelty": 5,
-        "reliability": 3,
-        "actionability": 3,
-        "purpose_alignment": 2,
-        "preference_fit": 3
-      },
-      "total_score": 3.6,
-      "must_include": false
-    },
-    {
-      "source_id": "src_20261205_011",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "publisher": "OpenAI News",
-      "author": null,
-      "published_at": "2026-12-04",
-      "event_date": null,
-      "collected_at": "2026-12-05T11:50:24.296814+09:00",
-      "source_type": "primary",
-      "language": "en",
-      "content_hash": "sha256:3f1ff58e2eea6d7ac2a9d504e5ed36f8d45a35c40630eede19cb988a9c5d7a1b",
-      "retrieval_status": "success",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "category": "ai_coding",
-      "priority": "high",
-      "topics": [
-        "uncategorized"
-      ],
-      "scores": {
-        "relevance": 3,
-        "impact": 1,
-        "novelty": 5,
-        "reliability": 5,
-        "actionability": 4,
-        "purpose_alignment": 2,
-        "preference_fit": 3
-      },
-      "total_score": 3.2,
-      "must_include": false
-    },
-    {
-      "source_id": "src_20261205_012",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "publisher": "OpenAI News",
-      "author": null,
-      "published_at": "2026-12-04",
-      "event_date": null,
-      "collected_at": "2026-12-05T11:50:24.296814+09:00",
-      "source_type": "primary",
-      "language": "en",
-      "content_hash": "sha256:b9fccdc187f981a30337f1a5e42c3b65a90842299ae6870b94840b767977c543",
-      "retrieval_status": "success",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "category": "ai_coding",
-      "priority": "high",
-      "topics": [
-        "uncategorized"
-      ],
-      "scores": {
-        "relevance": 3,
-        "impact": 1,
-        "novelty": 5,
-        "reliability": 5,
-        "actionability": 3,
-        "purpose_alignment": 2,
-        "preference_fit": 3
-      },
-      "total_score": 3.05,
       "must_include": false
     }
   ],
