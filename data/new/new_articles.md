@@ -1,103 +1,93 @@
-# 新着記事ダイジェスト 2026-12-08
+# 新着記事ダイジェスト 2026-12-09
 
-候補 10件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
+候補 9件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## v2.1.339
+## 🚨 Scaling a coordinated response to critical vulnerabilities
 
-- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.339
-- 発行元: Claude Code Releases(種別: primary)
-- 公開日: 2026-12-07
+- URL: https://openai.com/index/vulnerability-response-with-ai
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-08
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a "don't ask again" choice to the "This session belongs to another account" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off ( #113656 ) Added Remote Control, /background and /fork to Code Mode Added View live output to 
+Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
 
-## Copilot Fusion: #1 among coding agents, at one-third the cost
+## v2.1.340
 
-- URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost
-- 発行元: GitHub Blog(種別: primary)
-- 公開日: 2026-12-07
-- トピック: ai_coding
-- 総合スコア: 3.9
-
-Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .
-
-## OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表
-
-- URL: https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html
-- 発行元: Publickey(種別: secondary)
-- 公開日: 2026-12-07
-- トピック: ai_coding
-- 総合スコア: 3.75
-
-米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...
-
-## AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys
-
-- URL: https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-07
-- トピック: ai_coding
-- 総合スコア: 3.75
-
-AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in. By Steef-Jan Wiggers
-
-## OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate
-
-- URL: https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-07
-- トピック: ai_coding
-- 総合スコア: 3.6
-
-OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Leela Kumili
-
-## Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes
-
-- URL: https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-07
-- トピック: ai_coding
-- 総合スコア: 3.6
-
-In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient permissions. For AI agentic workloads, this mechanism prevents credential leaking (such as OAuth 2 tokens) caused by prompt injection. By Ariadne Conill, Kavitha Daula
-
-## Graduating AI Agents: The Data Access Question Every Leader Needs to Answer First
-
-- URL: /sponsored/2026/12/graduating-ai-agents-the-data-access-question-every-leader-needs-to-answer-first
-- 発行元: Harvard Business Review(種別: secondary)
-- 公開日: 2026-12-07
-- トピック: ai_coding
-- 総合スコア: 3.6
-
-Sponsor Content Webinar from AWS and Cyera.
-
-## Why Skills Determine Who Controls AI in Financial Services
-
-- URL: /sponsored/2026/12/why-skills-determine-who-controls-ai-in-financial-services
-- 発行元: Harvard Business Review(種別: secondary)
-- 公開日: 2026-12-03
-- トピック: ai_coding
-- 総合スコア: 3.4
-
-Sponsor Content from AWS and Moody’s.
-
-## 古川大臣記者会見（令和8年12月8日）動画を掲載しました
-
-- URL: https://www.digital.go.jp/speech/minister-261208-01
-- 発行元: デジタル庁 新着情報(種別: primary)
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.340
+- 発行元: Claude Code Releases(種別: primary)
 - 公開日: 2026-12-08
-- トピック: uncategorized
-- 総合スコア: 3.05
+- トピック: ai_coding
+- 総合スコア: 4.15
 
+What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript Gateway: Added managed.require_loaded_settings , which refuses requests from people
 
+## Perplexity builds and secures AI search with Codex and Daybreak
 
-## 公金受取口座として登録可能な口座の金融機関（信用組合）の一覧を更新しました
+- URL: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-08
+- トピック: ai_coding
+- 総合スコア: 4.15
 
-- URL: https://www.digital.go.jp/policies/account_registration/list-registerable-account/shinkumi
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-07
-- トピック: uncategorized
-- 総合スコア: 3.05
+See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
 
+## Millennium expands access to OpenAI models and expertise
 
+- URL: https://openai.com/index/millennium-expands-openai-access
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-08
+- トピック: ai_coding
+- 総合スコア: 4.15
+
+Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
+
+## PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開
+
+- URL: https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html
+- 発行元: Publickey(種別: secondary)
+- 公開日: 2026-12-08
+- トピック: sier_business
+- 総合スコア: 3.8
+
+SaaS型の可観測ツール「Datadog」を提供している同名のDatadog社は、Goで書かれたPostgreSQLプロキシ「PG Proxy」をオープンソースで公開しました。 We’re open sourcing PG Proxy, D...
+
+## Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text
+
+- URL: https://www.infoq.com/news/2026/12/gemini-decisions-api
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-08
+- トピック: ai_coding
+- 総合スコア: 3.75
+
+Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or "other" option is added. By Hien Luu
+
+## Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model
+
+- URL: https://www.infoq.com/news/2026/12/amazon-ergo
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-08
+- トピック: ai_coding
+- 総合スコア: 3.75
+
+Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford
+
+## Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints
+
+- URL: https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-08
+- トピック: ai_coding
+- 総合スコア: 3.75
+
+AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers
+
+## OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast
+
+- URL: https://www.infoq.com/news/2026/12/openai-performance-factory
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-08
+- トピック: ai_coding
+- 総合スコア: 3.6
+
+OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT. By Craig Risi
