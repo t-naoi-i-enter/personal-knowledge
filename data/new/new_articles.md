@@ -1,93 +1,103 @@
-# 新着記事ダイジェスト 2026-12-09
+# 新着記事ダイジェスト 2026-12-10
 
-候補 9件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
+候補 10件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## 🚨 Scaling a coordinated response to critical vulnerabilities
+## v2.1.341
 
-- URL: https://openai.com/index/vulnerability-response-with-ai
-- 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-08
-- トピック: ai_coding
-- 総合スコア: 4.15
-
-Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
-
-## v2.1.340
-
-- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.340
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.341
 - 発行元: Claude Code Releases(種別: primary)
-- 公開日: 2026-12-08
+- 公開日: 2026-12-09
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript Gateway: Added managed.require_loaded_settings , which refuses requests from people
+What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when "defaultMode": "default" is at the top level of your managed or user settings; they now start in manual mode Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code Fixed remote MCP servers asking you
 
-## Perplexity builds and secures AI search with Codex and Daybreak
+## OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
 
-- URL: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+- URL: https://openai.com/index/violence-interventions-in-chatgpt
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-08
+- 公開日: 2026-12-09
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
+Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
 
-## Millennium expands access to OpenAI models and expertise
+## How Mazda and OpenAI are rethinking automotive design with Astra
 
-- URL: https://openai.com/index/millennium-expands-openai-access
+- URL: https://openai.com/index/mazda-openai-automotive-design-astra
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-08
+- 公開日: 2026-12-09
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
+Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
 
-## PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開
+## 令和9年度ガバメントクラウドにおける地方公共団体への窓口DXSaaS提供事業者の募集を開始しました
 
-- URL: https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html
-- 発行元: Publickey(種別: secondary)
-- 公開日: 2026-12-08
-- トピック: sier_business
+- URL: https://www.digital.go.jp/policies/cs-dx/dxsaas/13c03906-b2ac-48e3-ab2d-e529bcd4e722
+- 発行元: デジタル庁 新着情報(種別: primary)
+- 公開日: 2026-12-10
+- トピック: public_policy
+- 総合スコア: 3.85
+
+
+
+## Is Your Sales Team Built for the AI Era?
+
+- URL: /2026/12/is-your-sales-team-built-for-the-ai-era
+- 発行元: Harvard Business Review(種別: secondary)
+- 公開日: 2026-12-09
+- トピック: engineering_management
 - 総合スコア: 3.8
 
-SaaS型の可観測ツール「Datadog」を提供している同名のDatadog社は、Goで書かれたPostgreSQLプロキシ「PG Proxy」をオープンソースで公開しました。 We’re open sourcing PG Proxy, D...
+Four ways leaders can rethink hiring, onboarding, coaching, and retention.
 
-## Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text
+## PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers
 
-- URL: https://www.infoq.com/news/2026/12/gemini-decisions-api
+- URL: https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-08
-- トピック: ai_coding
-- 総合スコア: 3.75
-
-Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or "other" option is added. By Hien Luu
-
-## Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model
-
-- URL: https://www.infoq.com/news/2026/12/amazon-ergo
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-08
-- トピック: ai_coding
-- 総合スコア: 3.75
-
-Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford
-
-## Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints
-
-- URL: https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-08
-- トピック: ai_coding
-- 総合スコア: 3.75
-
-AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers
-
-## OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast
-
-- URL: https://www.infoq.com/news/2026/12/openai-performance-factory
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-08
+- 公開日: 2026-12-09
 - トピック: ai_coding
 - 総合スコア: 3.6
 
-OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT. By Craig Risi
+PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions. One-click installation simplifies client integration, while semantic search reduces the tool definitions exposed to AI models. By Leela Kumili
+
+## AI Is Making Risk Tolerance a Core Leadership Skill
+
+- URL: /2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill
+- 発行元: Harvard Business Review(種別: secondary)
+- 公開日: 2026-12-09
+- トピック: mba
+- 総合スコア: 3.55
+
+How to get comfortable making big bets.
+
+## How much water and electricity does AI use?
+
+- URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-09
+- トピック: uncategorized
+- 総合スコア: 3.05
+
+New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
+
+## 自治体窓口DX「書かないワンストップ窓口」：窓口DXSaaSを導入した自治体に向けて特定個人情報保護評価の情報提供に関する資料を掲載しました
+
+- URL: https://www.digital.go.jp/policies/cs-dx
+- 発行元: デジタル庁 新着情報(種別: primary)
+- 公開日: 2026-12-09
+- トピック: uncategorized
+- 総合スコア: 3.05
+
+
+
+## ガバメントAI 源内に関する「源内利用状況ダッシュボード」の解説動画を掲載しました
+
+- URL: https://www.digital.go.jp/policies/genai/9e605683-217d-464a-876a-342214d0a743
+- 発行元: デジタル庁 新着情報(種別: primary)
+- 公開日: 2026-12-09
+- トピック: uncategorized
+- 総合スコア: 3.05
+
+
