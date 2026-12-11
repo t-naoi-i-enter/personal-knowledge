@@ -1,102 +1,112 @@
-# 新着記事ダイジェスト 2026-12-10
+# 新着記事ダイジェスト 2026-12-11
 
-候補 10件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
+候補 11件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## v2.1.341
+## 🚨 Update on the May 2026 GitHub security incident
 
-- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.341
-- 発行元: Claude Code Releases(種別: primary)
-- 公開日: 2026-12-09
-- トピック: ai_coding
-- 総合スコア: 4.15
-
-What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when "defaultMode": "default" is at the top level of your managed or user settings; they now start in manual mode Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code Fixed remote MCP servers asking you
-
-## OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
-
-- URL: https://openai.com/index/violence-interventions-in-chatgpt
-- 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-09
-- トピック: ai_coding
-- 総合スコア: 4.15
-
-Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
-
-## How Mazda and OpenAI are rethinking automotive design with Astra
-
-- URL: https://openai.com/index/mazda-openai-automotive-design-astra
-- 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-09
-- トピック: ai_coding
-- 総合スコア: 4.15
-
-Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
-
-## 令和9年度ガバメントクラウドにおける地方公共団体への窓口DXSaaS提供事業者の募集を開始しました
-
-- URL: https://www.digital.go.jp/policies/cs-dx/dxsaas/13c03906-b2ac-48e3-ab2d-e529bcd4e722
-- 発行元: デジタル庁 新着情報(種別: primary)
+- URL: https://blog.github.com/security/update-on-the-may-2026-github-security-incident
+- 発行元: GitHub Blog(種別: primary)
 - 公開日: 2026-12-10
-- トピック: public_policy
-- 総合スコア: 3.85
+- トピック: uncategorized
+- 総合スコア: 2.8
 
+We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .
 
+## Honoring human rights defenders
 
-## Is Your Sales Team Built for the AI Era?
+- URL: https://openai.com/index/honoring-human-rights-defenders
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-10
+- トピック: ai_coding
+- 総合スコア: 4.3
 
-- URL: /2026/12/is-your-sales-team-built-for-the-ai-era
-- 発行元: Harvard Business Review(種別: secondary)
-- 公開日: 2026-12-09
-- トピック: engineering_management
-- 総合スコア: 3.8
+On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
 
-Four ways leaders can rethink hiring, onboarding, coaching, and retention.
+## v2.1.345
 
-## PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.345
+- 発行元: Claude Code Releases(種別: primary)
+- 公開日: 2026-12-10
+- トピック: ai_coding
+- 総合スコア: 4.15
 
-- URL: https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool
+What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast Added automatic model switching for messages that safeguards flag as crypta
+
+## Investing in San Francisco
+
+- URL: https://openai.com/index/investing-in-san-francisco-housing
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-10
+- トピック: ai_coding
+- 総合スコア: 4.15
+
+OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
+
+## Additional privacy information for Australian users
+
+- URL: https://openai.com/policies/au-privacy-information
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-10
+- トピック: ai_coding
+- 総合スコア: 4.15
+
+Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
+
+## Reconstructing molecular structures with AI
+
+- URL: https://openai.com/index/reconstructing-molecular-structures-with-ai
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-10
+- トピック: ai_coding
+- 総合スコア: 4.15
+
+OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
+
+## Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses
+
+- URL: https://www.infoq.com/news/2026/12/anthropic-agent-harnesses
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-09
+- 公開日: 2026-12-10
+- トピック: ai_coding
+- 総合スコア: 3.75
+
+Anthropic has released "Unhobbling Agent Harnesses,". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy and includes matching prompt-audit and harness-audit commands for Claude Code. By Robert Krzaczyński
+
+## Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM
+
+- URL: https://www.infoq.com/articles/architecture-as-code-finos-calm
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-11
 - トピック: ai_coding
 - 総合スコア: 3.6
 
-PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions. One-click installation simplifies client integration, while semantic search reduces the tool definitions exposed to AI models. By Leela Kumili
+FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations include schema authoring effort, experimental tooling, and unresolved cross-repository reference conventions. By Akshar Prabhu Desai
 
-## AI Is Making Risk Tolerance a Core Leadership Skill
+## 令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員一覧を掲載しました
 
-- URL: /2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill
-- 発行元: Harvard Business Review(種別: secondary)
-- 公開日: 2026-12-09
-- トピック: mba
-- 総合スコア: 3.55
-
-How to get comfortable making big bets.
-
-## How much water and electricity does AI use?
-
-- URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use
-- 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-09
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
-
-## 自治体窓口DX「書かないワンストップ窓口」：窓口DXSaaSを導入した自治体に向けて特定個人情報保護評価の情報提供に関する資料を掲載しました
-
-- URL: https://www.digital.go.jp/policies/cs-dx
+- URL: https://www.digital.go.jp/press/1f63230f-4c8a-45ee-a653-25c15491ff57
 - 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-09
+- 公開日: 2026-12-11
 - トピック: uncategorized
 - 総合スコア: 3.05
 
 
 
-## ガバメントAI 源内に関する「源内利用状況ダッシュボード」の解説動画を掲載しました
+## JPHACKS 2026において、デジタル大臣奨励賞を交付しました
 
-- URL: https://www.digital.go.jp/policies/genai/9e605683-217d-464a-876a-342214d0a743
+- URL: https://www.digital.go.jp/policies/digital_human_resources/award/20261115
 - 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-09
+- 公開日: 2026-12-11
+- トピック: uncategorized
+- 総合スコア: 3.05
+
+
+
+## 古川大臣記者会見（令和8年12月11日）動画を掲載しました
+
+- URL: https://www.digital.go.jp/speech/minister-261211-01
+- 発行元: デジタル庁 新着情報(種別: primary)
+- 公開日: 2026-12-11
 - トピック: uncategorized
 - 総合スコア: 3.05
 
