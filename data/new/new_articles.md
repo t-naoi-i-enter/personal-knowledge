@@ -1,13 +1,13 @@
-# 新着記事ダイジェスト 2026-12-13
+# 新着記事ダイジェスト 2026-12-14
 
 候補 1件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch
+## HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を
 
-- URL: https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch
-- 発行元: InfoQ(種別: secondary)
+- URL: https://www.publickey1.jp/blog/26/hashicorp_1.html
+- 発行元: Publickey(種別: secondary)
 - 公開日: 2026-12-13
 - トピック: ai_coding
 - 総合スコア: 3.75
 
-AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. CloudFront download traffic peaked at 4.1 times its normal daily maximum, with cache hit ratios of 98.4% at edge locations and 99.5% within ISP networks. By Renato Losio
+IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある活動が発見されたこと、そしてTerraformをクラウドサー...
