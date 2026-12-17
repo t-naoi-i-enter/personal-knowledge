@@ -1,103 +1,103 @@
-# 新着記事ダイジェスト 2026-12-16
+# 新着記事ダイジェスト 2026-12-17
 
 候補 10件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## 🚨 Dynamic Weird Machine Programming
+## AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します
 
-- URL: https://openai.com/index/dynamic-weird-machine-programming
-- 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-15
+- URL: https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79
+- 発行元: デジタル庁 新着情報(種別: primary)
+- 公開日: 2026-12-17
 - トピック: ai_coding
-- 総合スコア: 4.15
+- 総合スコア: 4.3
 
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
 
-## v2.1.348
 
-- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.348
+## v2.1.349
+
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.349
 - 発行元: Claude Code Releases(種別: primary)
-- 公開日: 2026-12-15
+- 公開日: 2026-12-16
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP : with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting Added a warning on stderr when claude -p
+What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call Added CLAUDE
 
-## How Meesho lets AI clear low-risk pull requests
+## How Deutsche Telekom turns conversation into connection
 
-- URL: https://openai.com/business/customer-stories/meesho-code-review-codex
+- URL: https://openai.com/business/customer-stories/deutsche-telekom-iaw
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-15
+- 公開日: 2026-12-16
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
+Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
 
-## How GitHub Copilot Fusion can save energy on coding agent tasks
+## How to use evals to make GitHub Copilot more effective
 
-- URL: https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks
+- URL: https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective
 - 発行元: GitHub Blog(種別: primary)
-- 公開日: 2026-12-15
+- 公開日: 2026-12-16
 - トピック: ai_coding
-- 総合スコア: 3.9
+- 総合スコア: 4.05
 
-In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .
+This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .
 
-## Article: Building Privacy-Aware MCP Servers: An Engineering Runbook
+## Presentation: Reliable Retrieval for Production AI Systems
 
-- URL: https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook
+- URL: https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-16
+- トピック: ai_coding
+- 総合スコア: 3.75
+
+Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval, utilizing bootstrap statistical evals, and establishing continuous observability to survive strict banking governance. By Lan Chu
+
+## HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと
+
+- URL: https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html
+- 発行元: Publickey(種別: secondary)
+- 公開日: 2026-12-16
+- トピック: ai_coding
+- 総合スコア: 3.6
+
+IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi...
+
+## Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions
+
+- URL: https://www.infoq.com/news/2026/12/github-agent-host-protocol
 - 発行元: InfoQ(種別: secondary)
 - 公開日: 2026-12-16
 - トピック: ai_coding
 - 総合スコア: 3.6
 
-This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and canary tests in CI. A synthetic customer-support example and reference implementation demonstrate how these measures reduce data exposure. By Adwait Arun Sathe, Saurabh Yergattikar
+GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations. By Leela Kumili
 
-## Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces
+## v2.1.351
 
-- URL: https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel
-- 発行元: InfoQ(種別: secondary)
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.351
+- 発行元: Claude Code Releases(種別: primary)
 - 公開日: 2026-12-16
-- トピック: ai_coding
-- 総合スコア: 3.6
+- トピック: uncategorized
+- 総合スコア: 3.05
 
-Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language assistant, native Model Context Protocol (MCP) tools, reusable diagnostic skills and specialised trace views for generative AI workloads. By Matt Saunders
+What's changed Bug fixes and reliability improvements
 
-## AWS Assurance Automates Audit Evidence Across Accounts and AI Agents
+## v2.1.350
 
-- URL: https://www.infoq.com/news/2026/12/aws-assurance-ga
-- 発行元: InfoQ(種別: secondary)
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.350
+- 発行元: Claude Code Releases(種別: primary)
 - 公開日: 2026-12-16
-- トピック: ai_coding
-- 総合スコア: 3.6
+- トピック: uncategorized
+- 総合スコア: 3.05
 
-AWS has made AWS Assurance generally available, an AI-powered service that continuously collects audit evidence and maps it to more than 15 frameworks, including SOC 2 and FedRAMP. It scans Bedrock AgentCore agents, exposes an MCP server, and bills per Assurance Processing Unit, arriving months after Audit Manager entered maintenance mode. By Steef-Jan Wiggers
+What's changed Bug fixes and reliability improvements
 
-## The judgement bubble
+## How Brex is testing Daybreak to speed up security reviews
 
-- URL: https://openai.com/index/the-judgement-bubble
+- URL: https://openai.com/business/customer-stories/brex-daybreak-security-reviews
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-15
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-
-## JP PINTの「民間事業者の取組（企業間取引編）―令和8年度」を更新しました
-
-- URL: https://www.digital.go.jp/policies/electronic_invoice/3c928a7b-780d-4b2a-b309-f48fd32f83b8
-- 発行元: デジタル庁 新着情報(種別: primary)
 - 公開日: 2026-12-16
 - トピック: uncategorized
 - 総合スコア: 3.05
 
-
-
-## AI・デジタル改革推進会議（第2回）の議事録を掲載しました
-
-- URL: https://www.digital.go.jp/councils/ai_digital/030f4a66-ed3d-44f6-88db-4108b394e5cd
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-16
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
+Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
