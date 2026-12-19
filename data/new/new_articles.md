@@ -1,112 +1,132 @@
-# 新着記事ダイジェスト 2026-12-18
+# 新着記事ダイジェスト 2026-12-19
 
-候補 11件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
+候補 13件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## 🚨 Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection
+## v2.1.353
 
-- URL: https://www.infoq.com/news/2026/12/cisco-openai-shirudo
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-17
-- トピック: ai_coding
-- 総合スコア: 3.75
-
-Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems. The project targets the gap between the speed of AI driven attacks and the time it takes to roll out patches in production. By Matt Saunders
-
-## v2.1.352
-
-- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.352
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.353
 - 発行元: Claude Code Releases(種別: primary)
-- 公開日: 2026-12-17
+- 公開日: 2026-12-18
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and
+What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off Added tooltips that show a link's address on h
 
-## Global post-election report
+## Staying in the loop: Measuring human oversight of agent-mediated AI research
 
-- URL: https://openai.com/index/global-post-election-report
+- URL: https://openai.com/index/human-oversight-of-ai-research
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-17
+- 公開日: 2026-12-18
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
+OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
 
-## PerfectTed is making AI everyone’s advantage
+## How we built Intelligent UI in ChatGPT
 
-- URL: https://openai.com/business/customer-stories/perfectted
+- URL: https://openai.com/index/how-we-built-intelligent-ui
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-17
+- 公開日: 2026-12-18
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
+Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
 
-## How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day
+## Introducing GPT-Live-1.2 with full-duplex video
 
-- URL: https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day
-- 発行元: GitHub Blog(種別: primary)
-- 公開日: 2026-12-17
+- URL: https://openai.com/index/introducing-gpt-live-1-2
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-18
 - トピック: ai_coding
-- 総合スコア: 3.9
+- 総合スコア: 4.15
 
-Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .
+GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
 
-## Human Advantages of Technology Teams in the Age of AI
+## From better models to faster inference with Etched
 
-- URL: https://www.infoq.com/news/2026/12/human-tech-teams-AI
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-17
-- トピック: engineering_management
-- 総合スコア: 3.8
-
-Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better. When we use AI, we should check our assumptions and be curious. Factors like the environment that we work in and psychological safety in our teams contribute to the performance of technology teams. By Ben Linders
-
-## Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay
-
-- URL: https://www.infoq.com/news/2026/12/automated-rust-transcoding
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-17
+- URL: https://openai.com/index/faster-inference-with-etched
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-18
 - トピック: ai_coding
-- 総合スコア: 3.75
+- 総合スコア: 4.15
 
-Rust Anything is an open-source harness and MCP server that guides coding agents in porting code to Rust. It records existing application behavior and blocks deployment until the Rust version matches every recorded case. Benchmarks show large speedups for CLI and server workloads, but slower single calls because of FFI overhead. Some engineers criticized one-to-one ports. By Olimpiu Pop
+OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
 
-## Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android
+## Qodo reviews code 1.5x as fast with 50% fewer tokens
 
-- URL: https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha
+- URL: https://openai.com/business/customer-stories/qodo
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-18
+- トピック: ai_coding
+- 総合スコア: 4.15
+
+GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
+
+## QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production
+
+- URL: https://www.infoq.com/news/2026/12/agent-identity-authorization
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-17
+- 公開日: 2026-12-18
 - トピック: ai_coding
 - 総合スコア: 3.6
 
-Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models. By Sergio De Simone
+At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that services actually check and verified loops in which an agent earns each permission with evidence. By Andrew Hoblitzell
 
-## 「行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令及び行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令の一部を改正する命令案」に対する意見募集を行います
+## GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle
 
-- URL: https://www.digital.go.jp/get-involved/procedure/e54eddce-adb2-4005-9b61-3c54f4eaa17d
+- URL: https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-18
+- トピック: ai_coding
+- 総合スコア: 3.6
+
+GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi
+
+## Podcast: Clear, Relevant, Actionable: Practical Tips For Technical Communicators
+
+- URL: https://www.infoq.com/podcasts/why-technical-people-struggle-communicate
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-18
+- トピック: personal_purpose
+- 総合スコア: 3.35
+
+In this podcast, Shane Hastie, Lead Editor for Culture & Methods, spoke to Neil Thompson about what his research across hundreds of Teach the Geek Podcast interviews reveals about why technical people struggle to communicate, the communication maturity model from individual contributor to CTO, and practical tips for clear, relevant, and actionable presentations. By Neil Thompson
+
+## Market beyond your means
+
+- URL: https://openai.com/index/market-beyond-your-means
+- 発行元: OpenAI News(種別: primary)
+- 公開日: 2026-12-18
+- トピック: uncategorized
+- 総合スコア: 3.05
+
+Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
+
+## 電子署名法に関するグレーゾーン解消制度に基づく回答（ウイングアーク1st株式会社）を掲載しました
+
+- URL: https://www.digital.go.jp/policies/digitalsign_grayzone
 - 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-17
+- 公開日: 2026-12-18
 - トピック: uncategorized
 - 総合スコア: 3.05
 
 
 
-## 地方公共団体情報システム標準化の課題の把握及び今後の推進方策に関する検討会（第2回） の開催情報や資料を掲載しました
+## 中途採用者インタビュー（OSSチーム総括、総務総括）を掲載しました
 
-- URL: https://www.digital.go.jp/councils/local-governments-standardization-issues/f6683b33-1271-47f3-bceb-749ad0e41a1e
+- URL: https://www.digital.go.jp/recruitment/worker-interviews
 - 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-17
+- 公開日: 2026-12-18
 - トピック: uncategorized
 - 総合スコア: 3.05
 
 
 
-## 公募公告：「保険証利用受付システムの運用保守業務一式」を掲載しました
+## 古川大臣記者会見（令和8年12月18日）動画を掲載しました
 
-- URL: https://www.digital.go.jp/procurement/b02f2cfa-30dd-4a39-9a60-c909ed0b2ee3
+- URL: https://www.digital.go.jp/speech/minister-261218-01
 - 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-17
+- 公開日: 2026-12-18
 - トピック: uncategorized
 - 総合スコア: 3.05
 
