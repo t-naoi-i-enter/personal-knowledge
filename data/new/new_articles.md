@@ -1,152 +1,122 @@
-# 新着記事ダイジェスト 2026-12-22
+# 新着記事ダイジェスト 2026-12-23
 
-候補 15件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
+候補 12件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## 🚨 Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+## The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 
-- URL: https://openai.com/index/introducing-gpt-6-2-cyber
+- URL: https://openai.com/index/chatgpt-financial-services-updates
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-21
+- 公開日: 2026-12-22
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
+Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
 
-## 🚨 Firmware Vulnerability Research With Codex
+## An update on OpenAI’s approach to safety cases
 
-- URL: https://openai.com/business/learn/firmware-vulnerability-research-with-codex
+- URL: https://openai.com/index/openai-safety-cases-update
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-10
-- トピック: uncategorized
-- 総合スコア: 2.75
-
-Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.
-
-## v2.1.354
-
-- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.354
-- 発行元: Claude Code Releases(種別: primary)
-- 公開日: 2026-12-21
+- 公開日: 2026-12-22
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5 Changed effort to start at medium on Op
+OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 
-## Introducing OpenAI Voyager
+## Opening an OpenAI Office in Canada
 
-- URL: https://openai.com/index/voyager
+- URL: https://openai.com/index/opening-an-openai-office-in-canada
 - 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-21
+- 公開日: 2026-12-22
 - トピック: ai_coding
 - 総合スコア: 4.15
 
-OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
 
-## GPT-Ada helps physicists make progress on decades-old problems
+## 令和8年度（2026年度）デジタル庁情報システム調達改革検討会（第4回）の開催情報と資料を掲載しました
 
-- URL: https://openai.com/index/gpt-ada-physics
-- 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-21
-- トピック: ai_coding
-- 総合スコア: 4.15
-
-In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
-
-## The next generation of game development
-
-- URL: https://openai.com/index/next-generation-game-development
-- 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-21
-- トピック: ai_coding
-- 総合スコア: 4.15
-
-OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
-
-## Hebbia gets the right answer in 40% fewer steps with GPT-6.3
-
-- URL: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
-- 発行元: OpenAI News(種別: primary)
-- 公開日: 2026-12-21
-- トピック: ai_coding
-- 総合スコア: 4.15
-
-With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
-
-## These are the Copilot skills GitHub employees use every day
-
-- URL: https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day
-- 発行元: GitHub Blog(種別: primary)
-- 公開日: 2026-12-21
-- トピック: ai_coding
-- 総合スコア: 3.9
-
-Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .
-
-## BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載
-
-- URL: https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html
-- 発行元: Publickey(種別: secondary)
-- 公開日: 2026-12-21
-- トピック: ai_coding
-- 総合スコア: 3.6
-
-Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ...
-
-## AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability
-
-- URL: https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-21
-- トピック: ai_coding
-- 総合スコア: 3.6
-
-Amazon Web Services (AWS) is making it easier for organisations to modernise existing data lakes by introducing managed migration of Apache Hive tables to Apache Iceberg through Amazon S3 Tables. By Craig Risi
-
-## What Can We Do to Stay Human in the Age of AI
-
-- URL: https://www.infoq.com/news/2026/12/human-age-AI-leaders
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-21
-- トピック: ai_coding
-- 総合スコア: 3.6
-
-LLMs, agentic coding, vibe coding, AI: they bring incredible democratizing opportunities to us. And yet, what are we unleashing? Data storytellers must stay in control of AI agents, and leaders should show what the AI future looks like and scale bottom-up. By Ben Linders
-
-## Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week
-
-- URL: https://www.infoq.com/news/2026/12/kiro-crew-software-factory
-- 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-21
-- トピック: ai_coding
-- 総合スコア: 3.6
-
-The team behind Kiro Crew, the open-source coding agent workspace from Amazon, has published a follow-up to its claim that three engineers merged 1,000 pull requests in seven days. In a blog post dated 26 October, Zejiang (Joe) Guo, Bolin Chen and Zezhen Xu, the engineers who build Kiro Crew full time, describe the controls that keep the pipeline stable at that volume. By Matt Saunders
-
-## 古川大臣記者会見（令和8年12月22日）動画を掲載しました
-
-- URL: https://www.digital.go.jp/speech/minister-261222-01
+- URL: https://www.digital.go.jp/councils/procurement-reform/FY2026/fd8cf770-c0b5-47a1-8f70-f864b7f38b5a
 - 発行元: デジタル庁 新着情報(種別: primary)
+- 公開日: 2026-12-22
+- トピック: public_policy
+- 総合スコア: 3.85
+
+
+
+## Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage
+
+- URL: https://www.infoq.com/news/2026/12/strands-harness-optimizer
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-22
+- トピック: ai_coding
+- 総合スコア: 3.75
+
+AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks. By Anthony Alford
+
+## What Does AI Really Mean for SaaS Companies?
+
+- URL: /2026/12/what-does-ai-really-mean-for-saas-companies
+- 発行元: Harvard Business Review(種別: secondary)
+- 公開日: 2026-12-22
+- トピック: sier_business
+- 総合スコア: 3.65
+
+Research on where legacy firms still have an advantage—and where they don’t.
+
+## Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に
+
+- URL: https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html
+- 発行元: Publickey(種別: secondary)
+- 公開日: 2026-12-22
+- トピック: ai_coding
+- 総合スコア: 3.6
+
+Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイ...
+
+## Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds
+
+- URL: https://www.infoq.com/news/2026/12/ai-code-review
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-22
+- トピック: ai_coding
+- 総合スコア: 3.6
+
+Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of production outcomes. By November 2026, 96 per cent of changes needed one reviewer or fewer, reverts fell from 4.9 to 1.6 per 1000 merges, and approval waits shortened. By Olimpiu Pop
+
+## Inside Honeycomb's Move From Lambda Functions to Managed Instances
+
+- URL: https://www.infoq.com/news/2026/12/honeycomb-lambda-functions
+- 発行元: InfoQ(種別: secondary)
+- 公開日: 2026-12-22
+- トピック: ai_coding
+- 総合スコア: 3.6
+
+Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity chosen by the customer. The post, Outgrowing Lambda Functions, Not Lambda, was written by Liz Fong-Jones, Technical Fellow at Honeycomb. This reduced costs by up to 56%. By Matt Saunders
+
+## v2.1.356
+
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.356
+- 発行元: Claude Code Releases(種別: primary)
 - 公開日: 2026-12-22
 - トピック: uncategorized
 - 総合スコア: 3.05
 
+What's changed Bug fixes and reliability improvements
 
+## v2.1.355
 
-## ガバメントAI 源内に関する「【開発記録】国会答弁作成支援AI ①前例なき挑戦の始まり」の動画を掲載しました
-
-- URL: https://www.digital.go.jp/policies/genai/c989adea-bfbb-4765-b3ea-7e7273d2f278
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-21
+- URL: https://github.com/anthropics/claude-code/releases/tag/v2.1.355
+- 発行元: Claude Code Releases(種別: primary)
+- 公開日: 2026-12-22
 - トピック: uncategorized
 - 総合スコア: 3.05
 
+What's changed Bug fixes and reliability improvements
 
+## 日・ベルギーICT及びデジタル改革分野専門家会合を開催しました
 
-## 個人番号カードにおけるPQC対応研究会（第1回・第2回）の開催情報と資料を掲載しました
-
-- URL: https://www.digital.go.jp/councils/mynumbercard_pqc
+- URL: https://www.digital.go.jp/press/bf8d46fd-0fe7-4604-8822-b6fa1e101e28
 - 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-21
+- 公開日: 2026-12-22
 - トピック: uncategorized
 - 総合スコア: 3.05
 
