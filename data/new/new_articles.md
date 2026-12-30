@@ -1,83 +1,43 @@
-# 新着記事ダイジェスト 2026-12-29
+# 新着記事ダイジェスト 2026-12-30
 
-候補 8件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
+候補 4件。Daily Brief の生成は Claude Code で `/morning-brief` を実行する。
 
-## Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey
+## Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search
 
-- URL: https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026
+- URL: https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-28
+- 公開日: 2026-12-29
 - トピック: ai_coding
-- 総合スコア: 3.75
+- 総合スコア: 3.6
 
-This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project. By Michael Redlich
+This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and hybrid retrieval. An MCP integration exposes traceable search results to AI clients. By Gabor Koos
 
-## Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification
+## HBR Subscribers’ Top Articles of 2026
 
-- URL: https://www.infoq.com/news/2026/12/lean-code-verification
+- URL: /2026/12/hbr-subscribers-top-articles-of-2026
+- 発行元: Harvard Business Review(種別: secondary)
+- 公開日: 2026-12-29
+- トピック: mba
+- 総合スコア: 3.4
+
+Topics include organizational transformation, leadership, and what truly makes a great team.
+
+## The Conversations Leaders Need to Keep Having in 2027
+
+- URL: /podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027
+- 発行元: Harvard Business Review(種別: secondary)
+- 公開日: 2026-12-29
+- トピック: mba
+- 総合スコア: 3.4
+
+IdeaCast hosts Alison Beard and Adi Ignatius discuss what we learned about AI, geopolitics, moral leadership and more in 2026 and what to expect this year.
+
+## QCon AI New York 2026: The Future of the Engineering Org
+
+- URL: https://www.infoq.com/news/2026/12/future-engineering-org
 - 発行元: InfoQ(種別: secondary)
-- 公開日: 2026-12-28
-- トピック: ai_coding
-- 総合スコア: 3.75
+- 公開日: 2026-12-29
+- トピック: personal_purpose
+- 総合スコア: 3.35
 
-Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case shows how formal verification can check complex AI-assisted work, as in AWS's Cedar. Verification confirms logical validity, not intent or maintainability. By Olimpiu Pop
-
-## マイナポータルの一部機能停止に伴う各種申請・届出等への対応について
-
-- URL: https://www.digital.go.jp/press/20261228_01
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-28
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
-
-## ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）
-
-- URL: https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-28
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
-
-## 公募公告：「国家資格等情報連携・活用システムに係るオンライン決済サービスの提供等業務（令和9年度）」を掲載しました
-
-- URL: https://www.digital.go.jp/procurement/e4eceaf7-275b-4734-a76c-db6cdae1ed47
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-28
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
-
-## ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入に係る公募について掲載しました
-
-- URL: https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-28
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
-
-## 公募公告：「ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入」を掲載しました
-
-- URL: https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-28
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
-
-## SNS等で著名人になりすました広告による詐欺にご注意ください
-
-- URL: https://www.digital.go.jp/press/332a5246-3b7c-498f-a099-8e9ef0e2530a
-- 発行元: デジタル庁 新着情報(種別: primary)
-- 公開日: 2026-12-28
-- トピック: uncategorized
-- 総合スコア: 3.05
-
-
+At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez
