@@ -1,53 +1,22 @@
 {
-  "generated_at": "2026-12-30T10:49:18.275567+09:00",
-  "date": "2026-12-30",
-  "count": 4,
+  "generated_at": "2026-12-31T10:34:46.533032+09:00",
+  "date": "2026-12-31",
+  "count": 1,
   "articles": [
     {
-      "source_id": "src_20261230_1579",
-      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
-      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems",
-      "publisher": "InfoQ",
-      "author": "Gabor Koos",
-      "published_at": "2026-12-29",
-      "event_date": null,
-      "collected_at": "2026-12-30T10:49:17.617271+09:00",
-      "source_type": "secondary",
-      "language": "en",
-      "content_hash": "sha256:f0be2477949e3bf62cd0ae253691648c4c721b734ed2d4537743eee9f99df1b7",
-      "retrieval_status": "success",
-      "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and hybrid retrieval. An MCP integration exposes traceable search results to AI clients. By Gabor Koos",
-      "category": "engineering_management",
-      "priority": "medium",
-      "topics": [
-        "ai_coding"
-      ],
-      "scores": {
-        "relevance": 4,
-        "impact": 4,
-        "novelty": 5,
-        "reliability": 3,
-        "actionability": 3,
-        "purpose_alignment": 2,
-        "preference_fit": 3
-      },
-      "total_score": 3.6,
-      "must_include": false
-    },
-    {
-      "source_id": "src_20261230_1613",
-      "title": "HBR Subscribers’ Top Articles of 2026",
-      "url": "/2026/12/hbr-subscribers-top-articles-of-2026",
+      "source_id": "src_20261231_1613",
+      "title": "The 10 Most Popular HBR Articles of December 2026",
+      "url": "/2026/12/the-10-most-popular-hbr-articles-of-december-2026",
       "publisher": "Harvard Business Review",
-      "author": "Gretchen Gavett",
-      "published_at": "2026-12-29",
+      "author": "HBR Editors",
+      "published_at": "2026-12-30",
       "event_date": null,
-      "collected_at": "2026-12-30T10:49:17.617271+09:00",
+      "collected_at": "2026-12-31T10:34:45.883874+09:00",
       "source_type": "secondary",
       "language": "en",
-      "content_hash": "sha256:ab0446ed756905d8229c0fdc2e5ee47188983a97e58a8f47f1475d712574b7ac",
+      "content_hash": "sha256:920c844d50b73186ee0e6b935cf17df7cb9a648cff1d0d052d6258f216661bc1",
       "retrieval_status": "success",
-      "summary": "Topics include organizational transformation, leadership, and what truly makes a great team.",
+      "summary": "Top reads on building risk tolerance, clarifying corporate strategy, managing workplace interruptions, and more.",
       "category": "mba",
       "priority": "medium",
       "topics": [
@@ -63,68 +32,6 @@
         "preference_fit": 3
       },
       "total_score": 3.4,
-      "must_include": false
-    },
-    {
-      "source_id": "src_20261230_1614",
-      "title": "The Conversations Leaders Need to Keep Having in 2027",
-      "url": "/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
-      "publisher": "Harvard Business Review",
-      "author": null,
-      "published_at": "2026-12-29",
-      "event_date": null,
-      "collected_at": "2026-12-30T10:49:17.617271+09:00",
-      "source_type": "secondary",
-      "language": "en",
-      "content_hash": "sha256:b808c9fd24de07a70dceb1ee82d0e4098564c0351f1309ef388c5941de341658",
-      "retrieval_status": "success",
-      "summary": "IdeaCast hosts Alison Beard and Adi Ignatius discuss what we learned about AI, geopolitics, moral leadership and more in 2026 and what to expect this year.",
-      "category": "mba",
-      "priority": "medium",
-      "topics": [
-        "mba"
-      ],
-      "scores": {
-        "relevance": 4,
-        "impact": 3,
-        "novelty": 5,
-        "reliability": 3,
-        "actionability": 3,
-        "purpose_alignment": 2,
-        "preference_fit": 3
-      },
-      "total_score": 3.4,
-      "must_include": false
-    },
-    {
-      "source_id": "src_20261230_1578",
-      "title": "QCon AI New York 2026: The Future of the Engineering Org",
-      "url": "https://www.infoq.com/news/2026/12/future-engineering-org",
-      "publisher": "InfoQ",
-      "author": "Daniel Dominguez",
-      "published_at": "2026-12-29",
-      "event_date": null,
-      "collected_at": "2026-12-30T10:49:17.617271+09:00",
-      "source_type": "secondary",
-      "language": "en",
-      "content_hash": "sha256:20dd57eb9e8b224b582de9da3fc90b1b0b20037490dd6b1d9486240edbde7c06",
-      "retrieval_status": "success",
-      "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
-      "category": "engineering_management",
-      "priority": "medium",
-      "topics": [
-        "personal_purpose"
-      ],
-      "scores": {
-        "relevance": 4,
-        "impact": 2,
-        "novelty": 5,
-        "reliability": 3,
-        "actionability": 3,
-        "purpose_alignment": 5,
-        "preference_fit": 3
-      },
-      "total_score": 3.35,
       "must_include": false
     }
   ],
